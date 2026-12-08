@@ -942,13 +942,13 @@ LOCATION:マリンポートかごしま
 DESCRIPTION:係船場所：マリンポートかごしま\n前港：長崎\n次港：清水\n船籍：マルタ\n総トン数：91\,011トン\n出典：鹿児島県 鹿児島港観光客船入港予定
 END:VEVENT
 BEGIN:VEVENT
-UID:6b79a42a65214bf51195d5e1@kagoshima-cruise-calendar
+UID:09a06a8eabf60561ddcc5006@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261027T073000
+DTSTART;TZID=Asia/Tokyo:20261027T070000
 DTEND;TZID=Asia/Tokyo:20261027T170000
-SUMMARY:🚢 ウェステルダム
+SUMMARY:🚢 ウエステルダム
 LOCATION:マリンポートかごしま
-DESCRIPTION:係船場所：マリンポートかごしま\n前港：清水\n次港：長崎\n船籍：オランダ\n総トン数：82\,862トン\n備考：原文のウエステルダムは既存予定のウェステルダムと同一船。清水から入港し長崎へ出港。当初予定から入港時間を変更。\n出典：鹿児島県 鹿児島港観光客船入港予定\n【緊急変更】UPDATE\n速報出典：家族LINE\n受信：2026-10-26T15:20:17.132000+09:00
+DESCRIPTION:係船場所：マリンポートかごしま\n前港：清水\n次港：長崎\n船籍：オランダ\n総トン数：82\,862トン\n出典：鹿児島県 鹿児島港観光客船入港予定
 END:VEVENT
 BEGIN:VEVENT
 UID:64beb4d81a9a656591d42051@kagoshima-cruise-calendar
@@ -989,8 +989,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8621e6756a0d688a5de8495c@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261102T120000
-DTEND;TZID=Asia/Tokyo:20261102T190000
+DTSTART;TZID=Asia/Tokyo:20261102T110000
+DTEND;TZID=Asia/Tokyo:20261102T183500
 SUMMARY:🚢 シルバームーン
 LOCATION:マリンポートかごしま
 DESCRIPTION:係船場所：マリンポートかごしま\n前港：東京\n次港：長崎\n船籍：バハマ\n総トン数：40\,844トン\n出典：鹿児島県 鹿児島港観光客船入港予定
@@ -998,7 +998,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dd982f38865ee8340403f79f@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261106T080000
+DTSTART;TZID=Asia/Tokyo:20261106T073000
 DTEND;TZID=Asia/Tokyo:20261106T140000
 SUMMARY:🚢 ルミナラ
 LOCATION:北ふ頭
@@ -1025,7 +1025,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2613ecd8bec2c0fb577723c0@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261111T080000
+DTSTART;TZID=Asia/Tokyo:20261111T073000
 DTEND;TZID=Asia/Tokyo:20261111T170000
 SUMMARY:🚢 飛鳥Ⅲ
 LOCATION:マリンポートかごしま
@@ -1034,7 +1034,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:99b4ccae501e46e8d3845fb7@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261113T080000
+DTSTART;TZID=Asia/Tokyo:20261113T073000
 DTEND;TZID=Asia/Tokyo:20261113T180000
 SUMMARY:🚢 シーボーンアンコール
 LOCATION:マリンポートかごしま
@@ -1043,7 +1043,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7de0430f2ff15bb39f911297@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261114T080000
+DTSTART;TZID=Asia/Tokyo:20261114T073000
 DTEND;TZID=Asia/Tokyo:20261114T160000
 SUMMARY:🚢 ＭＳＣベリッシマ
 LOCATION:マリンポートかごしま
@@ -1052,8 +1052,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:048a87a107ac262ca8ddd467@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261117T080000
-DTEND;TZID=Asia/Tokyo:20261117T200000
+DTSTART;TZID=Asia/Tokyo:20261117T073000
+DTEND;TZID=Asia/Tokyo:20261117T190000
 SUMMARY:🚢 スターナビゲーター
 LOCATION:マリンポートかごしま
 DESCRIPTION:係船場所：マリンポートかごしま\n前港：基隆\n次港：佐世保\n船籍：バハマ\n総トン数：75\,338トン\n出典：鹿児島県 鹿児島港観光客船入港予定
@@ -1061,7 +1061,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f112d8bf807b2c915e91d23b@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261118T103000
+DTSTART;TZID=Asia/Tokyo:20261118T100000
 DTEND;TZID=Asia/Tokyo:20261118T183000
 SUMMARY:🚢 ノルウェージャンジェイド
 LOCATION:マリンポートかごしま
@@ -1070,7 +1070,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9c0c6f4b204b58aca1dc85d3@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261119T070000
+DTSTART;TZID=Asia/Tokyo:20261119T063000
 DTEND;TZID=Asia/Tokyo:20261119T160000
 SUMMARY:🚢 ダイヤモンドプリンセス
 LOCATION:マリンポートかごしま
@@ -1088,7 +1088,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e6df452f020d1e12ebea8b8e@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261125T070000
+DTSTART;TZID=Asia/Tokyo:20261125T063000
 DTEND;TZID=Asia/Tokyo:20261125T190000
 SUMMARY:🚢 スペクトラムオブザシーズ
 LOCATION:マリンポートかごしま
@@ -1106,8 +1106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ad396be2bc5cd3e0471dc563@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;TZID=Asia/Tokyo:20261128T080000
-DTEND;TZID=Asia/Tokyo:20261128T170000
+DTSTART;TZID=Asia/Tokyo:20261128T073000
+DTEND;TZID=Asia/Tokyo:20261128T163000
 SUMMARY:🚢 イースタンビーナス
 LOCATION:マリンポートかごしま
 DESCRIPTION:係船場所：マリンポートかごしま\n前港：長崎\n次港：釜山\n船籍：パナマ\n総トン数：26\,594トン\n出典：鹿児島県 鹿児島港観光客船入港予定
@@ -1122,11 +1122,11 @@ LOCATION:マリンポートかごしま
 DESCRIPTION:係船場所：マリンポートかごしま\n前港：佐世保\n次港：釜山\n船籍：パナマ\n総トン数：26\,594トン\n出典：鹿児島県 鹿児島港観光客船入港予定
 END:VEVENT
 BEGIN:VEVENT
-UID:86dde2eea2e68c598e8e8d74@kagoshima-cruise-calendar
+UID:5c73f196e53e3feefedd849f@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Asia/Tokyo:20261214T090000
 DTEND;TZID=Asia/Tokyo:20261214T180000
-SUMMARY:🚢 サファイヤプリンセス
+SUMMARY:🚢 サファイアプリンセス
 LOCATION:マリンポートかごしま
 DESCRIPTION:係船場所：マリンポートかごしま\n前港：東京\n次港：那覇\n船籍：イギリス\n総トン数：115\,875トン\n出典：鹿児島県 鹿児島港観光客船入港予定
 END:VEVENT
