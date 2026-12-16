@@ -1140,6 +1140,69 @@ LOCATION:マリンポートかごしま
 DESCRIPTION:係船場所：マリンポートかごしま\n前港：長崎\n次港：八代\n船籍：キプロス\n総トン数：169\,379トン\n出典：鹿児島県 鹿児島港観光客船入港予定
 END:VEVENT
 BEGIN:VEVENT
+UID:4374fe4cabeefd643317ffa3@kagoshima-cruise-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Asia/Tokyo:20270115T080000
+DTEND;TZID=Asia/Tokyo:20270115T190000
+SUMMARY:🚢 スペクトラムオブザシーズ
+LOCATION:マリンポート
+DESCRIPTION:係船場所：マリンポート\n前港：油津\n次港：基隆\n船籍：キプロス\n総トン数：169\,379トン\n出典：鹿児島県 鹿児島港観光客船入港予定
+END:VEVENT
+BEGIN:VEVENT
+UID:bdcf9742966d485d680ca8a7@kagoshima-cruise-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Asia/Tokyo:20270125T090000
+DTEND;TZID=Asia/Tokyo:20270125T180000
+SUMMARY:🚢 サファイアプリンセス
+LOCATION:マリンポート
+DESCRIPTION:係船場所：マリンポート\n前港：東京\n次港：那覇\n船籍：イギリス\n総トン数：115\,875トン\n出典：鹿児島県 鹿児島港観光客船入港予定
+END:VEVENT
+BEGIN:VEVENT
+UID:084824592905cfd1c750ce9f@kagoshima-cruise-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Asia/Tokyo:20270220T090000
+DTEND;TZID=Asia/Tokyo:20270220T210000
+SUMMARY:🚢 シーボーンアンコール
+LOCATION:マリンポート
+DESCRIPTION:係船場所：マリンポート\n前港：石垣\n次港：油津\n船籍：バハマ\n総トン数：41\,865トン\n出典：鹿児島県 鹿児島港観光客船入港予定
+END:VEVENT
+BEGIN:VEVENT
+UID:c9c3b22be95154c02458251e@kagoshima-cruise-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:🚢 イースタンビーナス（時刻未定）
+LOCATION:北ふ頭
+DESCRIPTION:係船場所：北ふ頭\n前港：佐世保\n次港：釜山\n船籍：パナマ\n総トン数：26\,594トン\n入出港時刻未定（県の予定表は時刻欄が空白）\n出典：鹿児島県 鹿児島港観光客船入港予定
+END:VEVENT
+BEGIN:VEVENT
+UID:01fd4e8e0cb1eca6b9cc2fe4@kagoshima-cruise-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Asia/Tokyo:20270223T080000
+DTEND;TZID=Asia/Tokyo:20270223T180000
+SUMMARY:🚢 ナビゲーターオブザシーズ
+LOCATION:マリンポート
+DESCRIPTION:係船場所：マリンポート\n前港：八代\n次港：横浜\n船籍：バハマ\n総トン数：139\,999トン\n備考：初寄港\n出典：鹿児島県 鹿児島港観光客船入港予定
+END:VEVENT
+BEGIN:VEVENT
+UID:5a62e6cd6bbba3ba498b0d81@kagoshima-cruise-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Asia/Tokyo:20270225T080000
+DTEND;TZID=Asia/Tokyo:20270225T190000
+SUMMARY:🚢 スペクトラムオブザシーズ
+LOCATION:マリンポート
+DESCRIPTION:係船場所：マリンポート\n前港：長崎\n次港：上海\n船籍：キプロス\n総トン数：169\,379トン\n出典：鹿児島県 鹿児島港観光客船入港予定
+END:VEVENT
+BEGIN:VEVENT
+UID:c4a04a57597acc17d4e6ca21@kagoshima-cruise-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Asia/Tokyo:20270228T070000
+DTEND;TZID=Asia/Tokyo:20270228T143000
+SUMMARY:🚢 ノルウェージャンジェイド
+LOCATION:マリンポート
+DESCRIPTION:係船場所：マリンポート\n前港：長崎\n次港：広島\n船籍：バハマ\n総トン数：93\,558トン\n出典：鹿児島県 鹿児島港観光客船入港予定
+END:VEVENT
+BEGIN:VEVENT
 UID:195495065b97ce3d3c8b14da@kagoshima-cruise-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Asia/Tokyo:20261021T110000
